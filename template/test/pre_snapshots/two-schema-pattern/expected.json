@@ -4,18 +4,18 @@
     "id": {
       "inputId": "/ApiBaseObject",
       "id": {
+        "href": "/ApiBaseObject#",
         "protocol": null,
         "slashes": null,
-        "auth": null,
         "host": null,
-        "port": null,
+        "auth": null,
         "hostname": null,
-        "hash": "#",
-        "search": null,
-        "query": null,
+        "port": null,
         "pathname": "/ApiBaseObject",
+        "search": null,
         "path": "/ApiBaseObject",
-        "href": "/ApiBaseObject#"
+        "query": null,
+        "hash": "#"
       },
       "absoluteId": "/ApiBaseObject#"
     },
@@ -36,18 +36,18 @@
     "id": {
       "inputId": "/ApiMetadata",
       "id": {
+        "href": "/ApiMetadata#",
         "protocol": null,
         "slashes": null,
-        "auth": null,
         "host": null,
-        "port": null,
+        "auth": null,
         "hostname": null,
-        "hash": "#",
-        "search": null,
-        "query": null,
+        "port": null,
         "pathname": "/ApiMetadata",
+        "search": null,
         "path": "/ApiMetadata",
-        "href": "/ApiMetadata#"
+        "query": null,
+        "hash": "#"
       },
       "absoluteId": "/ApiMetadata#"
     },
