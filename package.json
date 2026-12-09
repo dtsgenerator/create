@@ -10,7 +10,7 @@
     "access": "public"
   },
   "bin": {
-    "create": "./bin/create.js"
+    "create": "bin/create.js"
   },
   "scripts": {
     "format": "prettier --check src/*.ts test/*.js",
